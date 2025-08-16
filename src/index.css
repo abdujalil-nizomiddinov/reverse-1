@@ -1,0 +1,89 @@
+@font-face {
+  font-display: swap;
+  font-family: "Red Hat Text";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/red-hat-text-v18-latin-regular.woff2") format("woff2");
+}
+@font-face {
+  font-display: swap;
+  font-family: "Red Hat Text";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fonts/red-hat-text-v18-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-display: swap;
+  font-family: "Red Hat Text";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/red-hat-text-v18-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-display: swap;
+  font-family: "Red Hat Text";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/red-hat-text-v18-latin-700.woff2") format("woff2");
+}
+:root {
+  --color-red: #c7380f;
+
+  --color-rose-900: #260f08;
+  --color-rose-500: #87635a;
+  --color-rose-400: #ad8a85;
+  --color-rose-300: #caafa7;
+  --color-rose-100: #f5eeec;
+  --color-rose-50: #fcf8f6;
+
+  --color-green: #1ea575;
+
+  --color-black: #000000;
+  --color-white: #ffffff;
+
+  --font-primary: "Red Hat Text", sans-serif;
+
+  --text-preset-1-size: 5.6rem;
+  --text-preset-2-size: 2.4rem;
+  --text-preset-3-size: 1.6rem;
+  --text-preset-4-size: 1.4rem;
+
+  --text-preset-1-line-height: 1.29;
+  --text-preset-2-line-height: 1.25;
+  --text-preset-3-line-height: 1.5;
+  --text-preset-4-line-height: 1.5;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+  height: 100%;
+}
+body {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 1.6rem;
+  background: var(--color-rose-50);
+  line-height: var(--text-preset-3-line-height);
+  color: var(--color-rose-900);
+  height: 100%;
+}
+.container {
+  width: 100%;
+}
+ul,
+ol {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+img {
+  object-fit: cover;
+  display: flex;
+}
